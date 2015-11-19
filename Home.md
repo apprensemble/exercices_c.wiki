@@ -1,4 +1,4 @@
-# Welcome to the exercices_c wiki!
+# Bienvenue sur le wiki des exercices_c!
 
 * [[socket]]
 * [[streamIO]]
